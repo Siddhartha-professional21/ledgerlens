@@ -1,0 +1,25 @@
+# Secret keys — NEVER upload these
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folder
+venv/
+env/
+
+# Testing cache
+.pytest_cache/
+
+# MLflow experiment data
+mlruns/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/

@@ -1,0 +1,32 @@
+# Web framework and server
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+
+# RAG pipeline
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+PyMuPDF
+
+# Data processing
+pandas
+numpy
+
+# LLM (Groq)
+groq
+
+# MLflow tracking
+mlflow
+
+# Report generation
+reportlab
+
+# Frontend
+gradio
+
+# Testing
+pytest
+httpx
