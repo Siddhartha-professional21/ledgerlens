@@ -1,0 +1,13 @@
+transaction_id,date,vendor,amount,category,department,authorized_by,description
+TXN001,2024-01-10,Office Depot,320.00,Office Supplies,HR,John Smith,Paper and stationery
+TXN002,2024-01-11,Delta Airlines,2800.00,Travel,Sales,Sarah Jones,Client visit Chicago
+TXN003,2024-01-12,Unknown Vendor LLC,18500.00,Miscellaneous,Finance,,Large payment no description
+TXN004,2024-01-13,Hotel Grand,950.00,Travel,Engineering,Mike Chen,Conference stay
+TXN005,2024-01-14,Office Depot,320.00,Office Supplies,HR,John Smith,Paper and stationery
+TXN006,2024-12-31,Tech Solutions,450.00,Software,IT,Lisa Ray,Annual subscription
+TXN007,2024-01-16,Catering Co,8200.00,Entertainment,Marketing,,Team lunch — no auth
+TXN008,2027-03-15,Future Systems,1200.00,Software,IT,John Smith,Future dated transaction
+TXN009,2024-01-18,Amazon Business,780.00,Office Supplies,HR,Sarah Jones,Supplies restock
+TXN010,2024-01-19,Unknown Vendor LLC,18500.00,Miscellaneous,Finance,,Possible duplicate of TXN003
+TXN011,2024-01-20,Consulting Group,25000.00,Consulting,Finance,,No authorization above limit
+TXN012,2024-01-21,Stationery World,210.00,Office Supplies,Marketing,Mike Chen,Notebooks and pens
